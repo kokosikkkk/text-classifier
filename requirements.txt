@@ -1,0 +1,10 @@
+pandas
+numpy
+scikit-learn
+beautifulsoup4
+requests
+pymorphy3
+matplotlib
+seaborn
+jupyter
+tqdm
