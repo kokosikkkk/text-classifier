@@ -38,3 +38,16 @@ def get_pos_features(tokens):
             pos_features[pos] = 0
     return pos_features
 
+def get_level_features(lemmas, level_words):
+
+    total_words = len(lemmas)
+    level_features ={}
+    for level, words in level_words.items():
+        count = sum(1 for word in lemmas if word in words)
+        if total_words > 0:
+            level_features[level] = count / total_words
+        else:
+            level_features[level] = 0
+    return level_features
+
+
